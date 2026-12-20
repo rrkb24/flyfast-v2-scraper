@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:50:37.865Z",
+  "updated_at": "2026-12-20T20:51:53.679Z",
   "airport_count": 28,
   "airports": {
     "ATL": [
@@ -80,7 +80,7 @@
         "terminal": "Main Checkpoint",
         "waitTime": 10,
         "status": "Active",
-        "timestampMs": 1797788905739
+        "timestampMs": 1797799774176
       }
     ],
     "BOS": [
@@ -233,7 +233,7 @@
         "terminal": "Central Checkpoint",
         "waitTime": 15,
         "status": "Active",
-        "timestampMs": 1797788924538
+        "timestampMs": 1797799793873
       },
       {
         "id": "CLE_Estimated_TSA_Wait_Times",
@@ -247,60 +247,60 @@
         "terminal": "North Checkpoint",
         "waitTime": 15,
         "status": "Active",
-        "timestampMs": 1797788924538
+        "timestampMs": 1797799793873
       },
       {
         "id": "CLE_South_Checkpoint",
         "terminal": "South Checkpoint",
         "waitTime": 15,
         "status": "Active",
-        "timestampMs": 1797788924538
+        "timestampMs": 1797799793873
       }
     ],
     "CLT": [
       {
         "id": "CLT_Checkpoint_1___Standard",
         "terminal": "Checkpoint 1 – Standard",
-        "waitTime": 10,
+        "waitTime": 21,
         "status": "Active",
-        "timestampMs": 1797788928219
+        "timestampMs": 1797799798019
       },
       {
         "id": "CLT_Checkpoint_2___Standard",
         "terminal": "Checkpoint 2 – Standard",
         "waitTime": 10,
         "status": "Active",
-        "timestampMs": 1797788928219
+        "timestampMs": 1797799798019
       },
       {
         "id": "CLT_Checkpoint_2___TSA_Pre_",
         "terminal": "Checkpoint 2 – TSA Pre√",
         "waitTime": 10,
         "status": "Active",
-        "timestampMs": 1797788928219
+        "timestampMs": 1797799798019
       },
       {
         "id": "CLT_Checkpoint_3___Standard",
         "terminal": "Checkpoint 3 – Standard",
         "waitTime": 10,
         "status": "Active",
-        "timestampMs": 1797788928219
+        "timestampMs": 1797799798019
       }
     ],
     "CVG": [
       {
         "id": "CVG_CVG_Checkpoint___Standard",
         "terminal": "CVG Checkpoint – Standard",
-        "waitTime": 10,
+        "waitTime": 3,
         "status": "Active",
-        "timestampMs": 1797788931651
+        "timestampMs": 1797799801744
       },
       {
         "id": "CVG_CVG_Checkpoint___TSA_Pre_",
         "terminal": "CVG Checkpoint – TSA Pre√",
-        "waitTime": 3,
+        "waitTime": 4,
         "status": "Active",
-        "timestampMs": 1797788931651
+        "timestampMs": 1797799801744
       },
       {
         "id": "CVG_east",
@@ -316,51 +316,51 @@
         "terminal": "Security Checkpoint - General",
         "waitTime": null,
         "status": "Closed",
-        "timestampMs": 1797788931955
+        "timestampMs": 1797799802170
       },
       {
         "id": "DAL_Security_Checkpoint___TSA_PreCheck",
         "terminal": "Security Checkpoint - TSA PreCheck",
         "waitTime": null,
         "status": "Closed",
-        "timestampMs": 1797788931955
+        "timestampMs": 1797799802170
       }
     ],
     "DCA": [
       {
         "id": "DCA_Terminal_1___Standard",
         "terminal": "Terminal 1 - Standard",
-        "waitTime": 5,
+        "waitTime": 8,
         "status": "Active",
-        "timestampMs": 1797788934442
+        "timestampMs": 1797799805965
       },
       {
         "id": "DCA_Terminal_2_North___Standard",
         "terminal": "Terminal 2 North - Standard",
-        "waitTime": 5,
+        "waitTime": 6,
         "status": "Active",
-        "timestampMs": 1797788934442
+        "timestampMs": 1797799805965
       },
       {
         "id": "DCA_Terminal_2_North___TSA_PreCheck",
         "terminal": "Terminal 2 North - TSA PreCheck",
-        "waitTime": 5,
+        "waitTime": 7,
         "status": "Active",
-        "timestampMs": 1797788934442
+        "timestampMs": 1797799805965
       },
       {
         "id": "DCA_Terminal_2_South___Standard",
         "terminal": "Terminal 2 South - Standard",
         "waitTime": 5,
         "status": "Active",
-        "timestampMs": 1797788934442
+        "timestampMs": 1797799805965
       },
       {
         "id": "DCA_Terminal_2_South___TSA_PreCheck",
         "terminal": "Terminal 2 South - TSA PreCheck",
         "waitTime": 5,
         "status": "Active",
-        "timestampMs": 1797788934442
+        "timestampMs": 1797799805965
       }
     ],
     "DEN": [
@@ -420,7 +420,7 @@
         "terminal": "A21 - General",
         "waitTime": 5,
         "status": "Active",
-        "timestampMs": 1797788958200
+        "timestampMs": 1797799830324
       },
       {
         "id": "DFW_A21___Priority",
@@ -441,7 +441,7 @@
         "terminal": "A35 - General",
         "waitTime": 5,
         "status": "Active",
-        "timestampMs": 1797788958200
+        "timestampMs": 1797799830324
       },
       {
         "id": "DFW_A35___Priority",
@@ -462,14 +462,14 @@
         "terminal": "A7 - General",
         "waitTime": 2,
         "status": "Active",
-        "timestampMs": 1797788958200
+        "timestampMs": 1797799830324
       },
       {
         "id": "DFW_B30___General",
         "terminal": "B30 - General",
         "waitTime": 2,
         "status": "Active",
-        "timestampMs": 1797788958200
+        "timestampMs": 1797799830324
       },
       {
         "id": "DFW_B30___Priority",
@@ -490,7 +490,7 @@
         "terminal": "B9 - General",
         "waitTime": 39,
         "status": "Active",
-        "timestampMs": 1797788958200
+        "timestampMs": 1797799830324
       },
       {
         "id": "DFW_B9___Priority",
@@ -511,7 +511,7 @@
         "terminal": "C10 - General",
         "waitTime": null,
         "status": "Closed",
-        "timestampMs": 1797788958200
+        "timestampMs": 1797799830324
       },
       {
         "id": "DFW_C10___Priority",
@@ -532,7 +532,7 @@
         "terminal": "C11 - General",
         "waitTime": 2,
         "status": "Active",
-        "timestampMs": 1797788958200
+        "timestampMs": 1797799830324
       },
       {
         "id": "DFW_C11___Priority",
@@ -553,7 +553,7 @@
         "terminal": "C20 - General",
         "waitTime": 7,
         "status": "Active",
-        "timestampMs": 1797788958200
+        "timestampMs": 1797799830324
       },
       {
         "id": "DFW_C20___Standard",
@@ -574,7 +574,7 @@
         "terminal": "D18 - General",
         "waitTime": 7,
         "status": "Active",
-        "timestampMs": 1797788958200
+        "timestampMs": 1797799830324
       },
       {
         "id": "DFW_D18___Standard",
@@ -588,7 +588,7 @@
         "terminal": "D22 - General",
         "waitTime": null,
         "status": "Closed",
-        "timestampMs": 1797788958200
+        "timestampMs": 1797799830324
       },
       {
         "id": "DFW_D22___Standard",
@@ -602,7 +602,7 @@
         "terminal": "D30 - General",
         "waitTime": 0,
         "status": "Active",
-        "timestampMs": 1797788958200
+        "timestampMs": 1797799830324
       },
       {
         "id": "DFW_D30___Standard",
@@ -623,7 +623,7 @@
         "terminal": "E18 - General",
         "waitTime": 15,
         "status": "Active",
-        "timestampMs": 1797788958200
+        "timestampMs": 1797799830324
       },
       {
         "id": "DFW_E18___Standard",
@@ -637,7 +637,7 @@
         "terminal": "E33 - General",
         "waitTime": 2,
         "status": "Active",
-        "timestampMs": 1797788958200
+        "timestampMs": 1797799830324
       },
       {
         "id": "DFW_E33___Priority",
@@ -658,7 +658,7 @@
         "terminal": "E8 - General",
         "waitTime": 5,
         "status": "Active",
-        "timestampMs": 1797788958200
+        "timestampMs": 1797799830324
       },
       {
         "id": "DFW_E8___Priority",
@@ -725,107 +725,107 @@
       {
         "id": "IAH_Terminal_A_North___Standard",
         "terminal": "Terminal A North - Standard",
-        "waitTime": 5,
+        "waitTime": 4,
         "status": "Active",
-        "timestampMs": 1797788971028
+        "timestampMs": 1797799843554
       },
       {
         "id": "IAH_Terminal_A_North___TSA_PreCheck",
         "terminal": "Terminal A North - TSA PreCheck",
         "waitTime": 3,
         "status": "Active",
-        "timestampMs": 1797788971028
+        "timestampMs": 1797799843554
       },
       {
         "id": "IAH_Terminal_A_South___Standard",
         "terminal": "Terminal A South - Standard",
-        "waitTime": 13,
+        "waitTime": 15,
         "status": "Active",
-        "timestampMs": 1797788971028
+        "timestampMs": 1797799843554
       },
       {
         "id": "IAH_Terminal_B_Clear___Standard",
         "terminal": "Terminal B Clear - Standard",
         "waitTime": 5,
         "status": "Active",
-        "timestampMs": 1797788971028
+        "timestampMs": 1797799843554
       },
       {
         "id": "IAH_Terminal_B_PreChecK___Standard",
         "terminal": "Terminal B PreChecK - Standard",
         "waitTime": 5,
         "status": "Active",
-        "timestampMs": 1797788971028
+        "timestampMs": 1797799843554
       },
       {
         "id": "IAH_Terminal_B_Touchless_ID___TSA_PreCheck",
         "terminal": "Terminal B Touchless ID - TSA PreCheck",
         "waitTime": 5,
         "status": "Active",
-        "timestampMs": 1797788971028
+        "timestampMs": 1797799843554
       },
       {
         "id": "IAH_Terminal_B___Standard",
         "terminal": "Terminal B - Standard",
         "waitTime": 5,
         "status": "Active",
-        "timestampMs": 1797788971028
+        "timestampMs": 1797799843554
       },
       {
         "id": "IAH_Terminal_C_North___Premier",
         "terminal": "Terminal C North - Premier",
         "waitTime": 4,
         "status": "Active",
-        "timestampMs": 1797788971028
+        "timestampMs": 1797799843554
       },
       {
         "id": "IAH_Terminal_C_North___TSA_PreCheck",
         "terminal": "Terminal C North - TSA PreCheck",
         "waitTime": 3,
         "status": "Active",
-        "timestampMs": 1797788971028
+        "timestampMs": 1797799843554
       },
       {
         "id": "IAH_Terminal_C_South___Standard",
         "terminal": "Terminal C South - Standard",
-        "waitTime": 8,
+        "waitTime": 10,
         "status": "Active",
-        "timestampMs": 1797788971028
+        "timestampMs": 1797799843554
       },
       {
         "id": "IAH_Terminal_D_TSA_checkpoint_hours___Standard",
         "terminal": "Terminal D TSA checkpoint hours - Standard",
         "waitTime": null,
         "status": "Closed",
-        "timestampMs": 1797788971028
+        "timestampMs": 1797799843554
       },
       {
         "id": "IAH_Terminal_D___Standard",
         "terminal": "Terminal D - Standard",
         "waitTime": 5,
         "status": "Active",
-        "timestampMs": 1797788971028
+        "timestampMs": 1797799843554
       },
       {
         "id": "IAH_Terminal_D_has_modified_TSA_checkpoint_hours_because_only_two_airlines_currently_operate_from_the_terminal_and_passenger_flow_varies_throughout_the_day____Standard",
         "terminal": "Terminal D has modified TSA checkpoint hours because only two airlines currently operate from the terminal and passenger flow varies throughout the day. - Standard",
         "waitTime": null,
         "status": "Closed",
-        "timestampMs": 1797788971028
+        "timestampMs": 1797799843554
       },
       {
         "id": "IAH_Terminal_E___Standard",
         "terminal": "Terminal E - Standard",
-        "waitTime": 8,
+        "waitTime": 9,
         "status": "Active",
-        "timestampMs": 1797788971028
+        "timestampMs": 1797799843554
       },
       {
         "id": "IAH_Terminal_E___TSA_PreCheck",
         "terminal": "Terminal E - TSA PreCheck",
         "waitTime": 5,
         "status": "Active",
-        "timestampMs": 1797788971028
+        "timestampMs": 1797799843554
       }
     ],
     "JAX": [
@@ -839,16 +839,16 @@
       {
         "id": "JAX_JAX_Checkpoint___Standard",
         "terminal": "JAX Checkpoint - Standard",
-        "waitTime": 12,
+        "waitTime": 3,
         "status": "Active",
-        "timestampMs": 1797788974201
+        "timestampMs": 1797799845728
       },
       {
         "id": "JAX_JAX_Checkpoint___TSA_PreCheck",
         "terminal": "JAX Checkpoint - TSA PreCheck",
-        "waitTime": 3,
-        "status": "Active",
-        "timestampMs": 1797788974201
+        "waitTime": null,
+        "status": "Closed",
+        "timestampMs": 1797799845728
       }
     ],
     "JFK": [
@@ -1078,9 +1078,9 @@
       {
         "id": "LGA_Terminal_B___Standard",
         "terminal": "Terminal B - Standard",
-        "waitTime": 13,
+        "waitTime": 2,
         "status": "Active",
-        "timestampMs": 1797788995499
+        "timestampMs": 1797799868832
       },
       {
         "id": "LGA_Terminal_B___TSA_PreCheck",
@@ -1094,7 +1094,7 @@
         "terminal": "Terminal C - Standard",
         "waitTime": 3,
         "status": "Active",
-        "timestampMs": 1797788995499
+        "timestampMs": 1797799868832
       },
       {
         "id": "LGA_Terminal_C___TSA_PreCheck",
@@ -1136,44 +1136,44 @@
       {
         "id": "MCO_Terminal_A_B___Gates_1_59___Standard",
         "terminal": "Terminal A/B - Gates 1-59 - Standard",
-        "waitTime": 16,
+        "waitTime": 7,
         "status": "Active",
-        "timestampMs": 1797789000456
+        "timestampMs": 1797799874188
       },
       {
         "id": "MCO_Terminal_A_B___Gates_1_59___TSA_PreCheck",
         "terminal": "Terminal A/B - Gates 1-59 - TSA PreCheck",
-        "waitTime": 8,
+        "waitTime": 4,
         "status": "Active",
-        "timestampMs": 1797789000456
+        "timestampMs": 1797799874188
       },
       {
         "id": "MCO_Terminal_A_B___Gates_70_129___Standard",
         "terminal": "Terminal A/B - Gates 70-129 - Standard",
-        "waitTime": 19,
+        "waitTime": 6,
         "status": "Active",
-        "timestampMs": 1797789000456
+        "timestampMs": 1797799874188
       },
       {
         "id": "MCO_Terminal_A_B___Gates_70_129___TSA_PreCheck",
         "terminal": "Terminal A/B - Gates 70-129 - TSA PreCheck",
-        "waitTime": 7,
+        "waitTime": 4,
         "status": "Active",
-        "timestampMs": 1797789000456
+        "timestampMs": 1797799874188
       },
       {
         "id": "MCO_Terminal_C___Standard",
         "terminal": "Terminal C - Standard",
-        "waitTime": 11,
+        "waitTime": 7,
         "status": "Active",
-        "timestampMs": 1797789000456
+        "timestampMs": 1797799874188
       },
       {
         "id": "MCO_Terminal_C___TSA_PreCheck",
         "terminal": "Terminal C - TSA PreCheck",
         "waitTime": 3,
         "status": "Active",
-        "timestampMs": 1797789000456
+        "timestampMs": 1797799874188
       }
     ],
     "MIA": [
@@ -1203,7 +1203,7 @@
         "terminal": "Checkpoint 1 - TSA PreCheck",
         "waitTime": null,
         "status": "Closed",
-        "timestampMs": 1797789005730
+        "timestampMs": 1797799881012
       }
     ],
     "MSP": [
@@ -1240,14 +1240,14 @@
         "terminal": "Terminal 1 - Standard",
         "waitTime": null,
         "status": "Closed",
-        "timestampMs": 1797789010476
+        "timestampMs": 1797799885842
       },
       {
         "id": "MSP_Terminal_2___Standard",
         "terminal": "Terminal 2 - Standard",
         "waitTime": 2,
         "status": "Active",
-        "timestampMs": 1797789010476
+        "timestampMs": 1797799885842
       }
     ],
     "OMA": [
@@ -1291,7 +1291,7 @@
         "terminal": "Concourse A 5-10 minutes - Standard",
         "waitTime": 10,
         "status": "Active",
-        "timestampMs": 1797789014436
+        "timestampMs": 1797799890043
       },
       {
         "id": "OMA_Concourse_A__South_",
@@ -1340,7 +1340,7 @@
         "terminal": "Concourse B 5-10 minutes - Standard",
         "waitTime": null,
         "status": "Closed",
-        "timestampMs": 1797612486546
+        "timestampMs": 1797799890043
       },
       {
         "id": "OMA_Concourse_B__North_",
@@ -1354,30 +1354,30 @@
       {
         "id": "PDX_Gates_B_C___Standard",
         "terminal": "Gates B C - Standard",
-        "waitTime": 8,
+        "waitTime": 18,
         "status": "Active",
-        "timestampMs": 1797789019858
+        "timestampMs": 1797799895226
       },
       {
         "id": "PDX_Gates_B_C___TSA_PreCheck",
         "terminal": "Gates B C - TSA PreCheck",
         "waitTime": 5,
         "status": "Active",
-        "timestampMs": 1797789019858
+        "timestampMs": 1797799895226
       },
       {
         "id": "PDX_Gates_D_E___Standard",
         "terminal": "Gates D E - Standard",
-        "waitTime": 8,
+        "waitTime": 15,
         "status": "Active",
-        "timestampMs": 1797789019858
+        "timestampMs": 1797799895226
       },
       {
         "id": "PDX_Gates_D_E___TSA_PreCheck",
         "terminal": "Gates D E - TSA PreCheck",
-        "waitTime": 6,
+        "waitTime": 8,
         "status": "Active",
-        "timestampMs": 1797789019858
+        "timestampMs": 1797799895226
       }
     ],
     "PHL": [
@@ -1386,7 +1386,7 @@
         "terminal": "TSA PreCheck is available at Terminals A-East, C and D/E.  Non PreCheck passengers may use all security checkpoints except for Terminal C. - TSA PreCheck",
         "waitTime": 3,
         "status": "Active",
-        "timestampMs": 1797789027553
+        "timestampMs": 1797799902943
       },
       {
         "id": "PHL_TSA_PreCheck_is_available_at_Terminals_A_West_1__A_East__C_and_D_E___Non_PreCheck_passengers_may_use_all_security_checkpoints_except_for_Terminal_C____TSA_PreCheck",
@@ -1398,16 +1398,16 @@
       {
         "id": "PHL_Terminal_A_East___Standard",
         "terminal": "Terminal A-East - Standard",
-        "waitTime": 3,
+        "waitTime": 25,
         "status": "Active",
-        "timestampMs": 1797789027553
+        "timestampMs": 1797799902943
       },
       {
         "id": "PHL_Terminal_A_East___TSA_PreCheck",
         "terminal": "Terminal A-East - TSA PreCheck",
         "waitTime": 2,
         "status": "Active",
-        "timestampMs": 1797789027553
+        "timestampMs": 1797799902943
       },
       {
         "id": "PHL_Terminal_A_West_1___TSA_PreCheck",
@@ -1428,14 +1428,14 @@
         "terminal": "Terminal A-West - Standard",
         "waitTime": 3,
         "status": "Active",
-        "timestampMs": 1797789027553
+        "timestampMs": 1797799902943
       },
       {
         "id": "PHL_Terminal_B___Standard",
         "terminal": "Terminal B - Standard",
-        "waitTime": 4,
+        "waitTime": 6,
         "status": "Active",
-        "timestampMs": 1797789027553
+        "timestampMs": 1797799902943
       },
       {
         "id": "PHL_Terminal_B___TSA_PreCheck",
@@ -1449,28 +1449,28 @@
         "terminal": "Terminal C - TSA PreCheck",
         "waitTime": 3,
         "status": "Active",
-        "timestampMs": 1797789027553
+        "timestampMs": 1797799902943
       },
       {
         "id": "PHL_Terminal_D_E___Standard",
         "terminal": "Terminal D/E - Standard",
         "waitTime": 4,
         "status": "Active",
-        "timestampMs": 1797789027553
+        "timestampMs": 1797799902943
       },
       {
         "id": "PHL_Terminal_D_E___TSA_PreCheck",
         "terminal": "Terminal D/E - TSA PreCheck",
         "waitTime": 2,
         "status": "Active",
-        "timestampMs": 1797789027553
+        "timestampMs": 1797799902943
       },
       {
         "id": "PHL_Terminal_F___Standard",
         "terminal": "Terminal F - Standard",
         "waitTime": 3,
         "status": "Active",
-        "timestampMs": 1797789027553
+        "timestampMs": 1797799902943
       }
     ],
     "PHX": [
@@ -1479,42 +1479,42 @@
         "terminal": "Terminal 3 - Checkpoint - Standard",
         "waitTime": 9,
         "status": "Active",
-        "timestampMs": 1797789032797
+        "timestampMs": 1797799908489
       },
       {
         "id": "PHX_Terminal_4_Directions___Get_through_security_checkpoints_faster_using_PHXRESERVE____Standard",
         "terminal": "Terminal 4 Directions - Get through security checkpoints faster using PHXRESERVE. - Standard",
         "waitTime": 3,
         "status": "Active",
-        "timestampMs": 1797789032797
+        "timestampMs": 1797799908489
       },
       {
         "id": "PHX_Terminal_4___Checkpoint_A___Standard",
         "terminal": "Terminal 4 - Checkpoint A - Standard",
-        "waitTime": 12,
+        "waitTime": 14,
         "status": "Active",
-        "timestampMs": 1797789032797
+        "timestampMs": 1797799908489
       },
       {
         "id": "PHX_Terminal_4___Checkpoint_B___Standard",
         "terminal": "Terminal 4 - Checkpoint B - Standard",
-        "waitTime": 12,
+        "waitTime": 11,
         "status": "Active",
-        "timestampMs": 1797789032797
+        "timestampMs": 1797799908489
       },
       {
         "id": "PHX_Terminal_4___Checkpoint_C___Standard",
         "terminal": "Terminal 4 - Checkpoint C - Standard",
         "waitTime": 8,
         "status": "Active",
-        "timestampMs": 1797789032797
+        "timestampMs": 1797799908489
       },
       {
         "id": "PHX_Terminal_4___Checkpoint_D___Standard",
         "terminal": "Terminal 4 - Checkpoint D - Standard",
         "waitTime": 9,
         "status": "Active",
-        "timestampMs": 1797789032797
+        "timestampMs": 1797799908489
       },
       {
         "id": "PHX_assistant_Traffic_Alert___ongoing_overnight_lane_restrictions_on_E_B_Sky_Harbor_Boulevard_north_of_Terminal_3___Get_through_security_checkpoints_faster_using_PHXRESERVE____Standard",
@@ -1530,7 +1530,7 @@
         "terminal": "Main Checkpoint - CLEAR",
         "waitTime": 0,
         "status": "Active",
-        "timestampMs": 1797789037537
+        "timestampMs": 1797799913268
       },
       {
         "id": "PIT_Main_Checkpoint___Priority",
@@ -1551,7 +1551,7 @@
         "terminal": "Main Checkpoint - TSA PreCheck",
         "waitTime": 0,
         "status": "Active",
-        "timestampMs": 1797789037537
+        "timestampMs": 1797799913268
       }
     ],
     "SEA": [
